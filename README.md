@@ -18,7 +18,7 @@ that are meant to be publicly visible.
 | `Logo_matrix_open-black.png` | Full wordmark, black (light backgrounds) |
 | `Logo_matrix_open-white.png` | Full wordmark, white (dark backgrounds) — transparent, renders blank on a white viewer |
 | `matrix_logo.jpg` | Source sprite sheet the icon-only crops below were cut from |
-| `matrix-logo-main.png` | Icon mark only (glossy 3D spheres), transparent background — used as the OpenShift Virtualization catalog icon for [ocp-virt-workshop](https://github.com/matrixopensource/ocp-virt-workshop)'s Matrix-published VM templates |
+| `matrix-logo-main.png` | Icon mark only (glossy 3D spheres), transparent background — used as the OpenShift Virtualization catalog icon for the Matrix-published VM templates |
 | `matrix-logo-cyan.png` | Icon mark only (flat cyan dots), transparent background |
 | `matrix-logo-white.png` | Icon mark only (flat white dots), transparent background |
 
